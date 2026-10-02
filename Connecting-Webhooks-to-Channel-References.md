@@ -1,6 +1,6 @@
 To make further configuration easier, we're going to create a bridge between the Webhook and what the mod recognizes as the channel it should send webhooks requests in (aka messages).
 
-The structure will be `Channel reference`: `Webhook URL`.
+The structure will be `Channel reference: Webhook URL`.
 
 The Channel reference is a name (like "server-events") that you will use later in the other configs to set it as the channel to send those specific Webhooks in. It does NOT have to be necessarily the Discord channel name, although you can do it. The naming convention is up to you. Then, paste the Webhook URL, which are set to the actual Discord channel.
 
