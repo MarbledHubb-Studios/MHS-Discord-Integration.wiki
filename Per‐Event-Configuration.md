@@ -24,3 +24,5 @@ Some events will have extra settings. The following list contains all of the eve
 - `messageSent`
   - `allowUserPings`: Whether player messages logged from Minecraft into Discord should be able to ping other users. If enabled, typing the ping (with user ID) will actually ping the Discord member. If disabled, the ping will indicate the member, but they will not receive any label or sound cue.
   - `allowMassPings`: Similar to the above option, but massively scaled, as it allows or prohibits `@everyone` and `@here` pings. Use carefully.
+
+Configuration files changes will be synced on next server startup.
